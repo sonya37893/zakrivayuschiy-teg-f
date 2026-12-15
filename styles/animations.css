@@ -17,8 +17,6 @@
     transform: scale(1.25);
   }
 }
-
-/* ===== Анимация вспышки искр ===== */
 @keyframes sparks-fade {
   0% {
     opacity: 0;
