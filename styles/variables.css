@@ -1,1 +1,36 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  --display__font: 'PressStart2P';
+  --font-text: 'Inter-Variable';
+  --text-main-weight: 400;
+  --title-weight: 785;
+  --bg__gradient:  repeating-linear-gradient(
+      to bottom,
+      #d3d3d3,
+      #d3d3d3 2px,
+      transparent 2px,
+      transparent 4px
+    ),
+        repeating-linear-gradient(
+      to right,
+      #d3d3d3,
+      #d3d3d3 2px,
+      transparent 2px,
+      transparent 4px
+    ),
+ linear-gradient(
+      to bottom,
+      #e7e7e7 0%,
+      #e7e7e7 0.01%,
+      #1a1a1a 100%
+    );
+    --background__color: #FFFFFF;
+    --padding__header: 100px;
+    --logo__size: 49px;
+    --title__header: 14px;
+    --title-text: 18px;
+    --heart-contour-color: #000;
+    --heart-main-color: #ff0000;
+    --heart-core-color: #fff;
+    --heart-sparks-color: #ff0000;
+}
